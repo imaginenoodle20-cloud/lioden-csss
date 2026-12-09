@@ -404,3 +404,14 @@ div.comment {
     opacity: .6;
   }
 }
+
+/* V3: translucent forest-green main column */
+.container.main .col-md-9,
+.col-md-9 {
+  background: rgba(15, 35, 29, 0.70) !important;
+  color: #eef5df !important;
+  border-radius: 0 0 0 12px;
+}
+.panel, .table, .feature, .item {
+  box-shadow: 0 3px 8px rgba(0,0,0,.25) !important;
+}
