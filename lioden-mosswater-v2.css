@@ -94,17 +94,3 @@ h1 { text-align: center; }
 }
 
 .breadcrumb .active { color: var(--gold) !important; }
-
-
-/* Fix pale main content background */
-#pageContainer,
-#pageContainer.col-md-9.col-xs-12 {
-    background: rgba(15, 35, 29, 0.70) !important;
-    background-image: none !important;
-    color: #eef5df !important;
-}
-
-/* Keep profile content transparent */
-#fraProfileContent {
-    background: transparent !important;
-}
